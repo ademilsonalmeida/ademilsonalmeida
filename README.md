@@ -19,7 +19,7 @@ I am building the same product in four technologies, on top of a single API:
 | [protocolai-api](https://github.com/ademilsonalmeida/protocolai-api) | .NET 10 | Legal rules versioned by effective date, rotating refresh tokens with reuse detection |
 | [protocolai-web](https://github.com/ademilsonalmeida/protocolai-web) | React 19, React Router 8 | Tokens out of reach of page JavaScript, forms that work without JavaScript |
 | [protocolai-flutter](https://github.com/ademilsonalmeida/protocolai-flutter) | Flutter | Complaints recorded offline and sent when the connection returns, deadline reminders on the device |
-| Mobile app | .NET MAUI | Next step |
+| [protocolai-maui](https://github.com/ademilsonalmeida/protocolai-maui) | .NET MAUI | Logic in a plain .NET library that never references MAUI, full journey tested on the release build with the connection dropping midway |
 
 Each published repository includes tests, CI, recorded architecture decisions and known limitations. Their documentation is in Portuguese. I develop with AI agents working from specifications: I decide the architecture and the scope, and the tests check the result.
 

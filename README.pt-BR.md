@@ -19,7 +19,7 @@ O mesmo produto está sendo construído em quatro tecnologias, sobre uma única 
 | [protocolai-api](https://github.com/ademilsonalmeida/protocolai-api) | .NET 10 | Regras legais versionadas por vigência, refresh token rotativo com detecção de reuso |
 | [protocolai-web](https://github.com/ademilsonalmeida/protocolai-web) | React 19, React Router 8 | Tokens fora do alcance do JavaScript da página, formulários que funcionam sem JavaScript |
 | [protocolai-flutter](https://github.com/ademilsonalmeida/protocolai-flutter) | Flutter | Reclamações registradas sem internet e enviadas quando a conexão volta, lembretes de prazo no aparelho |
-| App móvel | .NET MAUI | Próxima etapa |
+| [protocolai-maui](https://github.com/ademilsonalmeida/protocolai-maui) | .NET MAUI | Lógica em uma biblioteca .NET que não conhece o MAUI, percurso completo testado no build de Release com queda de conexão no meio |
 
 Cada repositório publicado traz testes, CI, decisões de arquitetura registradas e as limitações conhecidas. Desenvolvo com agentes de IA a partir de especificações: eu decido a arquitetura e o escopo, e os testes conferem o resultado.
 
