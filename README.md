@@ -1,9 +1,46 @@
-### Hi there! 😁
+# Ademilson Almeida
 
-My name is Ademilson Almeida from Brazil (🇧🇷). I've been working as Developer since 2008 and currently I'm Mobile Developer at [Data System](https://www.datasystem.com.br).
+**English** · [Português](README.pt-BR.md)
 
-In my free time I like to play (and watch) soccer (⚽️), to watch movies (🎞️) and series (📺), to read books (📚), to listen to music (🎵) and staying with my family (👨‍👩‍👧‍👧).
+**Senior software engineer and .NET architect.** For more than 19 years I have built and modernized enterprise systems: ERPs, payment integrations and APIs that keep critical operations running.
 
-Would you like to find me?
+I am the person the team calls when the system is old, large and cannot go down.
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/ademilsonalmeida)](https://www.linkedin.com/in/ademilsonalmeida)
+[LinkedIn](https://www.linkedin.com/in/ademilsonalmeida)
+
+## Featured project: Protocolaí
+
+Brazilians who file a complaint with a phone company or a bank collect case numbers on paper, in screenshots and over calls, then lose track of the deadlines. Protocolaí stores each contact, calculates the deadline under the customer service decree in force on the date of the event, and gathers the evidence in a PDF case file.
+
+I am building the same product in four technologies, on top of a single API:
+
+| Part | Technology | Worth a look |
+| --- | --- | --- |
+| [protocolai-api](https://github.com/ademilsonalmeida/protocolai-api) | .NET 10 | Legal rules versioned by effective date, rotating refresh tokens with reuse detection |
+| [protocolai-web](https://github.com/ademilsonalmeida/protocolai-web) | React 19, React Router 8 | Tokens out of reach of page JavaScript, forms that work without JavaScript |
+| Mobile app | Flutter | Next step |
+| Mobile app | .NET MAUI | Planned |
+
+Each published repository includes tests, CI, recorded architecture decisions and known limitations. Their documentation is in Portuguese. I develop with AI agents working from specifications: I decide the architecture and the scope, and the tests check the result.
+
+## What I do best
+
+- **.NET backend architecture:** microservices, DDD, Clean Architecture and REST APIs.
+- **Legacy modernization without stopping the operation:** Delphi to C#, WCF to ASP.NET Core.
+- **Critical integrations:** card acquirers (Cielo, Rede, GetNet), e-commerce and bank payment slips.
+- **Cloud and containers:** Docker, Kubernetes (OKE) on Oracle Cloud, Google Cloud and Azure DevOps.
+- **Data:** SQL Server, Oracle and MongoDB, covering modeling, migration and query tuning.
+- **Web and mobile:** React, Next.js, Flutter and .NET MAUI.
+- **AI applied to engineering:** analysis, refactoring and documentation of legacy code.
+
+## Experience
+
+| Period | Company | Role |
+| --- | --- | --- |
+| 2021 – present | Data System | Specialist and technical reference: API architecture, legacy modernization, Kubernetes and mentoring |
+| 2021 | TAG Tecnologia para o Sistema Financeiro | .NET microservices on Google Cloud for the financial market |
+| 2011 – 2020 | Data System | ERP for footwear and clothing retail, Delphi to C# migration, e-commerce and payments |
+| 2011 | MkData | Systems for health insurers in PHP, Java and Oracle |
+| 2007 – 2011 | Unimed Limeira | Web systems, bank payment slips and Datasul/TOTVS support |
+
+Education: Systems Analysis and Development, Centro Universitário Anhanguera.
