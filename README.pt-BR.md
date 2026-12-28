@@ -21,6 +21,15 @@ O mesmo produto está sendo construído em quatro tecnologias, sobre uma única 
 | [protocolai-flutter](https://github.com/ademilsonalmeida/protocolai-flutter) | Flutter | Reclamações registradas sem internet e enviadas quando a conexão volta, lembretes de prazo no aparelho |
 | [protocolai-maui](https://github.com/ademilsonalmeida/protocolai-maui) | .NET MAUI | Lógica em uma biblioteca .NET que não conhece o MAUI, percurso completo testado no build de Release com queda de conexão no meio |
 
+![Cliente web: uma reclamação é registrada, os prazos legais aparecem e o dossiê em PDF é aberto](https://raw.githubusercontent.com/ademilsonalmeida/protocolai-web/main/docs/images/demo.gif)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ademilsonalmeida/protocolai-flutter/main/docs/images/demo.gif" width="270" alt="Aplicativo Flutter: uma reclamação é salva em modo avião e enviada quando a conexão volta" />
+  <img src="https://raw.githubusercontent.com/ademilsonalmeida/protocolai-maui/main/docs/images/demo.gif" width="270" alt="Aplicativo .NET MAUI: o mesmo percurso" />
+</p>
+
+<p align="center">Cliente web em React e, abaixo, os aplicativos Flutter e .NET MAUI registrando uma reclamação em modo avião. Dados fictícios.</p>
+
 Cada repositório publicado traz testes, CI, decisões de arquitetura registradas e as limitações conhecidas. Desenvolvo com agentes de IA a partir de especificações: eu decido a arquitetura e o escopo, e os testes conferem o resultado.
 
 ## O que faço melhor

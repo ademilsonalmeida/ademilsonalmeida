@@ -21,6 +21,15 @@ I am building the same product in four technologies, on top of a single API:
 | [protocolai-flutter](https://github.com/ademilsonalmeida/protocolai-flutter) | Flutter | Complaints recorded offline and sent when the connection returns, deadline reminders on the device |
 | [protocolai-maui](https://github.com/ademilsonalmeida/protocolai-maui) | .NET MAUI | Logic in a plain .NET library that never references MAUI, full journey tested on the release build with the connection dropping midway |
 
+![Web client: a complaint is filed, its legal deadlines appear and the PDF case file opens](https://raw.githubusercontent.com/ademilsonalmeida/protocolai-web/main/docs/images/demo.gif)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ademilsonalmeida/protocolai-flutter/main/docs/images/demo.gif" width="270" alt="Flutter app: a complaint is saved in airplane mode and sent when the connection returns" />
+  <img src="https://raw.githubusercontent.com/ademilsonalmeida/protocolai-maui/main/docs/images/demo.gif" width="270" alt=".NET MAUI app: the same journey" />
+</p>
+
+<p align="center">Web client in React, then the Flutter and .NET MAUI apps saving a complaint in airplane mode. Fictional data; the interface is in Portuguese.</p>
+
 Each published repository includes tests, CI, recorded architecture decisions and known limitations. Their documentation is in Portuguese. I develop with AI agents working from specifications: I decide the architecture and the scope, and the tests check the result.
 
 ## What I do best
